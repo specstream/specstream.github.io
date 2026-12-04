@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SpecStream open source</title>
-<meta name="description" content="Open source from SpecStream, the live web data engine: SDKs, plugins, actions and agent tools.">
+<meta name="description" content="Open source from SpecStream, the live web data engine: search API drop ins, EU DORA, NIS2 and AI Act vendor data, open datasets with DOIs, and agent tools.">
 <link rel="canonical" href="https://specstream.github.io/">
 <style>
 body{margin:0;background:#fff;color:#151515;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
@@ -18,6 +18,64 @@ li p{margin:4px 0 0;color:#555}footer{margin-top:56px;color:#777;font-size:14px}
 <h1>SpecStream open source</h1>
 <p class="lead">SpecStream is the live web data engine. Ask for data in plain words and get structured rows from the live web, with a source URL for each value. These are the open source pieces that put it inside the tools you already use.</p>
 <p class="cta"><a class="p" href="https://specstream.ai/">specstream.ai</a><a href="https://specstream.ai/docs">Docs</a><a href="https://specstream.ai/benchmarks">Benchmarks</a></p>
+<h2>Flagship repositories</h2>
+<ul>
+<li><a href="https://github.com/specstream/google-custom-search-api-migration">google-custom-search-api-migration</a><p>Move off the Google Custom Search JSON API before January 1, 2027: same request and JSON, $1 per 1,000 searches.</p></li>
+<li><a href="https://github.com/specstream/google-custom-search-api-shutdown">google-custom-search-api-shutdown</a><p>Open source AI apps that still call the Google Custom Search JSON API, with the file and line in each.</p></li>
+<li><a href="https://github.com/specstream/serpapi-serper-brave-dropin">serpapi-serper-brave-dropin</a><p>Keep your SerpApi, Serper, Brave or DataForSEO code and change one base address.</p></li>
+<li><a href="https://github.com/specstream/tavily-exa-firecrawl-dropin">tavily-exa-firecrawl-dropin</a><p>Drop in base URLs for Tavily, Exa and Firecrawl, in their own SDKs.</p></li>
+<li><a href="https://github.com/specstream/eu-sovereign-search-api-gdpr">eu-sovereign-search-api-gdpr</a><p>Web search for European AI apps: searches leave only from Frankfurt, with zero retention keys.</p></li>
+<li><a href="https://github.com/Specstreamai/eu-dora-saas-subprocessors-lei">eu-dora-saas-subprocessors-lei</a><p>SaaS vendor and subprocessor pairs with GLEIF LEI and parent LEI for DORA registers.</p></li>
+<li><a href="https://github.com/specstream/ecommerce-tech-stack-subprocessors-python">ecommerce-tech-stack-subprocessors-python</a><p>Enterprise ecommerce stores, tech stacks and SaaS subprocessor pages in Python.</p></li>
+<li><a href="https://github.com/specstream/x402-autonomous-agent-data">x402-autonomous-agent-data</a><p>B2B data calls an agent pays for in USDC with x402, with no account and no key.</p></li>
+<li><a href="https://github.com/specstream/n8n-make-zapier-specstream-workflows">n8n-make-zapier-specstream-workflows</a><p>Import ready n8n workflows, Make blueprints and Zapier code steps.</p></li>
+<li><a href="https://github.com/specstream/govcon-sam-usaspending-recompete-kit">govcon-sam-usaspending-recompete-kit</a><p>Federal contracts expiring by 2028 with incumbents, open SAM.gov solicitations and awards by NAICS code.</p></li>
+<li><a href="https://github.com/specstream/commercial-permits-osha-cre-kit">commercial-permits-osha-cre-kit</a><p>US commercial building permits, OSHA citations and WARN notices for CRE, insurance and construction.</p></li>
+<li><a href="https://github.com/specstream/fda-510k-warning-letters-tracker">fda-510k-warning-letters-tracker</a><p>FDA 510(k) clearances, warning letters and industry trials, with a weekly competitor watch.</p></li>
+<li><a href="https://github.com/specstream/us-public-datasets-python">us-public-datasets-python</a><p>Python recipes for live US and EU public datasets.</p></li>
+<li><a href="https://github.com/specstream/uk-companies-france-sirene-python">uk-companies-france-sirene-python</a><p>UK Companies House, France SIRENE and BODACC, and the global LEI register in Python.</p></li>
+</ul>
+<h2>EU compliance: DORA, NIS2 and the EU AI Act</h2>
+<ul>
+<li><a href="https://specstream.ai/dora-api">DORA Register of Information API</a><p>A vendor&#x27;s subprocessors with LEI and ultimate parent LEI, $0.05 a lookup.</p></li>
+<li><a href="https://specstream.ai/nis2-vendor-monitoring">NIS2 vendor monitoring</a><p>Every supplier&#x27;s subprocessors from its own trust center, each change with its date and source.</p></li>
+<li><a href="https://specstream.ai/eu-ai-act-vendor-inventory">EU AI Act vendor inventory</a><p>Which SaaS vendors send data to Anthropic, OpenAI, Google, xAI or Cohere, with each change dated.</p></li>
+<li><a href="https://specstream.ai/downloads/eu-vendor-register-sample-25.csv">Sample EU vendor register</a><p>25 rows as CSV, free to download.</p></li>
+</ul>
+<h2>Free tools</h2>
+<ul>
+<li><a href="https://specstream.ai/tools/dataset-finder">Dataset finder</a><p>Search every ready list in plain words and get any list as a CSV from $15.</p></li>
+<li><a href="https://specstream.ai/tools/vc-investor-finder">VC investor finder</a><p>6,759 venture capital, private equity and hedge fund firms from SEC Form ADV.</p></li>
+<li><a href="https://specstream.ai/tools/global-manufacturer-finder">Global manufacturer finder</a><p>412,359 manufacturers, suppliers and exporters in 198 countries.</p></li>
+<li><a href="https://specstream.ai/tools/global-store-locations-finder">Global store locations finder</a><p>Every location of 2,437 store, restaurant and bank brands in 11 countries.</p></li>
+<li><a href="https://specstream.ai/tools/saas-tech-churn-tracker">SaaS tech churn tracker</a><p>Which companies added or dropped Anthropic, Stripe, Cloudflare and other vendors, from published vendor lists.</p></li>
+</ul>
+<h2>Open datasets with a DOI</h2>
+<ul>
+<li><a href="https://zenodo.org/records/24808877">SaaS AI subprocessors and trust center graph 2026</a><p>Zenodo record 24808877, DOI 10.5281/zenodo.24808877</p></li>
+<li><a href="https://zenodo.org/records/24808908">US retail and commercial chain store locations 2026</a><p>Zenodo record 24808908, DOI 10.5281/zenodo.24808908</p></li>
+<li><a href="https://zenodo.org/records/24808928">US federal expiring contracts and EU UK public tenders 2026</a><p>Zenodo record 24808928, DOI 10.5281/zenodo.24808928</p></li>
+<li><a href="https://zenodo.org/records/24808956">Global industrial manufacturers and B2B suppliers 2026</a><p>Zenodo record 24808956, DOI 10.5281/zenodo.24808956</p></li>
+<li><a href="https://zenodo.org/records/24810777">UK new companies incorporated in 2026</a><p>Zenodo record 24810777, DOI 10.5281/zenodo.24810777</p></li>
+<li><a href="https://zenodo.org/records/24810779">SaaS tech churn and vendor switching signals 2026</a><p>Zenodo record 24810779, DOI 10.5281/zenodo.24810779</p></li>
+<li><a href="https://zenodo.org/records/24810784">Global freight and logistics companies 2026</a><p>Zenodo record 24810784, DOI 10.5281/zenodo.24810784</p></li>
+<li><a href="https://zenodo.org/records/24810788">Global ecommerce brands by platform and catalog size 2026</a><p>Zenodo record 24810788, DOI 10.5281/zenodo.24810788</p></li>
+<li><a href="https://zenodo.org/records/24814024">Global retail and restaurant chain store locations in 11 countries</a><p>Zenodo record 24814024, DOI 10.5281/zenodo.24814024</p></li>
+<li><a href="https://zenodo.org/records/24814044">Venture capital, private equity and hedge fund firms (SEC Form ADV)</a><p>Zenodo record 24814044, DOI 10.5281/zenodo.24814044</p></li>
+<li><a href="https://zenodo.org/records/24814053">FDA warning letters, December 2024 to November 2026</a><p>Zenodo record 24814053, DOI 10.5281/zenodo.24814053</p></li>
+<li><a href="https://zenodo.org/records/24814059">US Regulation Crowdfunding raises (SEC Form C)</a><p>Zenodo record 24814059, DOI 10.5281/zenodo.24814059</p></li>
+<li><a href="https://zenodo.org/records/24814065">US WARN Act layoff notices 2025 to 2026</a><p>Zenodo record 24814065, DOI 10.5281/zenodo.24814065</p></li>
+</ul>
+<h2>Compare and switch</h2>
+<ul>
+<li><a href="https://specstream.ai/alternatives/serpapi">SerpApi alternative</a><p>The same JSON at $1 per 1,000 searches.</p></li>
+<li><a href="https://specstream.ai/alternatives/exa">Exa alternative</a><p>Search and page contents in Exa&#x27;s shape.</p></li>
+<li><a href="https://specstream.ai/alternatives/tavily">Tavily alternative</a><p>Search and extract in Tavily&#x27;s shape.</p></li>
+<li><a href="https://specstream.ai/alternatives/firecrawl">Firecrawl alternative</a><p>Page text as Markdown at $0.80 per 1,000 pages.</p></li>
+<li><a href="https://specstream.ai/alternatives/builtwith">BuiltWith alternative</a><p>Frontend tags and backend vendors from 6,692 trust centers, from $49 a month.</p></li>
+<li><a href="https://specstream.ai/integrations/clay">SpecStream in Clay</a><p>Live web search and page text as Clay HTTP columns.</p></li>
+<li><a href="https://specstream.ai/deals">Current offers</a><p>A one time pack of 80,000 fast searches for $49 that never expires.</p></li>
+</ul>
 <h2>Repositories</h2>
 <ul>
 <li><a href="https://github.com/specstream/browser-agent">browser-agent</a><p>A browser agent in one Python file: Claude drives a real Chromium on a SpecStream browser session.</p></li>
@@ -26,7 +84,7 @@ li p{margin:4px 0 0;color:#555}footer{margin-top:56px;color:#777;font-size:14px}
 <li><a href="https://github.com/specstream/specstream-tools">specstream-tools</a><p>SpecStream inside Tools.</p></li>
 <li><a href="https://github.com/specstream/odoo-specstream">odoo-specstream</a><p>SpecStream inside Odoo.</p></li>
 <li><a href="https://github.com/specstream/status">status</a><p>Uptime monitor and status page for the SpecStream APIs</p></li>
-<li><a href="https://github.com/specstream/google-custom-search-api-shutdown">google-custom-search-api-shutdown</a><p>Open-source AI apps that still call Google&#x27;s Custom Search JSON API, which ends January 1, 2027: the file and line in each, what each project has said, and a script that checks again.</p></li>
+<li><a href="https://github.com/specstream/google-custom-search-api-shutdown">google-custom-search-api-shutdown</a><p>Open source AI apps that still call Google&#x27;s Custom Search JSON API, which ends January 1, 2027: the file and line in each, what each project has said, and a script that checks again.</p></li>
 <li><a href="https://github.com/specstream/specstream-cursor-plugin">specstream-cursor-plugin</a><p>SpecStream for Cursor: live web search, page extraction and Deep Search through the SpecStream MCP server</p></li>
 <li><a href="https://github.com/specstream/find-action">find-action</a><p>A GitHub Action that runs a SpecStream request and uploads the results as a CSV.</p></li>
 <li><a href="https://github.com/specstream/obsidian-specstream">obsidian-specstream</a><p>SpecStream inside Obsidian.</p></li>
@@ -42,6 +100,7 @@ li p{margin:4px 0 0;color:#555}footer{margin-top:56px;color:#777;font-size:14px}
 </ul>
 <h2>Where SpecStream runs</h2>
 <ul>
+<li><a href="https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api">Postman</a><p>Every SpecStream request ready to run, from search to x402.</p></li>
 <li><a href="https://www.notion.com/connections/specstream">Notion</a><p>SpecStream as a Notion connection.</p></li>
 <li><a href="https://webflow.com/apps/detail/specstream">Webflow</a><p>The SpecStream app in the Webflow Marketplace.</p></li>
 <li><a href="https://ai-sdk.dev/resources/tools/specstream">Vercel AI SDK</a><p>SpecStream tools for the AI SDK.</p></li>
@@ -53,5 +112,5 @@ li p{margin:4px 0 0;color:#555}footer{margin-top:56px;color:#777;font-size:14px}
 <li><a href="https://specstream.netlify.app/">Quickstart page</a><p>Search the live web in one request.</p></li>
 <li><a href="https://payapi.market/api/specstream-search-api">PayAPI Market</a><p>Search and Extract paid per call with x402.</p></li>
 </ul>
-<footer>Search API, Extract API and Deep Search at <a href="https://specstream.ai/">specstream.ai</a>. New accounts start with $2 of credit.</footer>
+<footer>Search API, Extract API and Deep Search at <a href="https://specstream.ai/">specstream.ai</a>. New accounts start with $2 of credit, no card. Monthly plans: Starter $49, Growth $199, Scale $499, Enterprise from $2,500.</footer>
 </main></body></html>
