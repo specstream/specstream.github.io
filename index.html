@@ -1,116 +1,109 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SpecStream open source</title>
-<meta name="description" content="Open source from SpecStream, the live web data engine: search API drop ins, EU DORA, NIS2 and AI Act vendor data, open datasets with DOIs, and agent tools.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecStream Commercial Dataset Catalog (6,000 Verified Datasets, 2026)</title>
+<meta name="description" content="Search 6,000 verified commercial datasets across 31 B2B, SaaS technographics, healthcare, logistics, retail, and compliance verticals. Instant CSV and Excel downloads on SpecStream.">
 <link rel="canonical" href="https://specstream.github.io/">
-<style>
-body{margin:0;background:#fff;color:#151515;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
-main{max-width:720px;margin:0 auto;padding:72px 24px 96px}
-h1{font-size:40px;line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
-.lead{font-size:20px;color:#444;margin:0 0 28px}
-.cta a{display:inline-block;margin:0 12px 12px 0;padding:10px 16px;border-radius:8px;border:1px solid #151515;color:#151515;text-decoration:none;font-weight:600}
-.cta a.p{background:#151515;color:#fff}
-h2{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#666;margin:48px 0 8px}
-ul{list-style:none;padding:0;margin:0}li{padding:16px 0;border-top:1px solid #eee}
-li a{font-weight:600;color:#151515;text-decoration:none;font-size:18px}li a:hover{text-decoration:underline}
-li p{margin:4px 0 0;color:#555}footer{margin-top:56px;color:#777;font-size:14px}footer a{color:#555}
-</style></head><body><main>
-<h1>SpecStream open source</h1>
-<p class="lead">SpecStream is the live web data engine. Ask for data in plain words and get structured rows from the live web, with a source URL for each value. These are the open source pieces that put it inside the tools you already use.</p>
-<p class="cta"><a class="p" href="https://specstream.ai/">specstream.ai</a><a href="https://specstream.ai/docs">Docs</a><a href="https://specstream.ai/benchmarks">Benchmarks</a></p>
-<h2>Flagship repositories</h2>
-<ul>
-<li><a href="https://github.com/specstream/google-custom-search-api-migration">google-custom-search-api-migration</a><p>Move off the Google Custom Search JSON API before January 1, 2027: same request and JSON, $1 per 1,000 searches.</p></li>
-<li><a href="https://github.com/specstream/google-custom-search-api-shutdown">google-custom-search-api-shutdown</a><p>Open source AI apps that still call the Google Custom Search JSON API, with the file and line in each.</p></li>
-<li><a href="https://github.com/specstream/serpapi-serper-brave-dropin">serpapi-serper-brave-dropin</a><p>Keep your SerpApi, Serper, Brave or DataForSEO code and change one base address.</p></li>
-<li><a href="https://github.com/specstream/tavily-exa-firecrawl-dropin">tavily-exa-firecrawl-dropin</a><p>Drop in base URLs for Tavily, Exa and Firecrawl, in their own SDKs.</p></li>
-<li><a href="https://github.com/specstream/eu-sovereign-search-api-gdpr">eu-sovereign-search-api-gdpr</a><p>Web search for European AI apps: searches leave only from Frankfurt, with zero retention keys.</p></li>
-<li><a href="https://github.com/Specstreamai/eu-dora-saas-subprocessors-lei">eu-dora-saas-subprocessors-lei</a><p>SaaS vendor and subprocessor pairs with GLEIF LEI and parent LEI for DORA registers.</p></li>
-<li><a href="https://github.com/specstream/ecommerce-tech-stack-subprocessors-python">ecommerce-tech-stack-subprocessors-python</a><p>Enterprise ecommerce stores, tech stacks and SaaS subprocessor pages in Python.</p></li>
-<li><a href="https://github.com/specstream/x402-autonomous-agent-data">x402-autonomous-agent-data</a><p>B2B data calls an agent pays for in USDC with x402, with no account and no key.</p></li>
-<li><a href="https://github.com/specstream/n8n-make-zapier-specstream-workflows">n8n-make-zapier-specstream-workflows</a><p>Import ready n8n workflows, Make blueprints and Zapier code steps.</p></li>
-<li><a href="https://github.com/specstream/govcon-sam-usaspending-recompete-kit">govcon-sam-usaspending-recompete-kit</a><p>Federal contracts expiring by 2028 with incumbents, open SAM.gov solicitations and awards by NAICS code.</p></li>
-<li><a href="https://github.com/specstream/commercial-permits-osha-cre-kit">commercial-permits-osha-cre-kit</a><p>US commercial building permits, OSHA citations and WARN notices for CRE, insurance and construction.</p></li>
-<li><a href="https://github.com/specstream/fda-510k-warning-letters-tracker">fda-510k-warning-letters-tracker</a><p>FDA 510(k) clearances, warning letters and industry trials, with a weekly competitor watch.</p></li>
-<li><a href="https://github.com/specstream/us-public-datasets-python">us-public-datasets-python</a><p>Python recipes for live US and EU public datasets.</p></li>
-<li><a href="https://github.com/specstream/uk-companies-france-sirene-python">uk-companies-france-sirene-python</a><p>UK Companies House, France SIRENE and BODACC, and the global LEI register in Python.</p></li>
-</ul>
-<h2>EU compliance: DORA, NIS2 and the EU AI Act</h2>
-<ul>
-<li><a href="https://specstream.ai/dora-api">DORA Register of Information API</a><p>A vendor&#x27;s subprocessors with LEI and ultimate parent LEI, $0.05 a lookup.</p></li>
-<li><a href="https://specstream.ai/nis2-vendor-monitoring">NIS2 vendor monitoring</a><p>Every supplier&#x27;s subprocessors from its own trust center, each change with its date and source.</p></li>
-<li><a href="https://specstream.ai/eu-ai-act-vendor-inventory">EU AI Act vendor inventory</a><p>Which SaaS vendors send data to Anthropic, OpenAI, Google, xAI or Cohere, with each change dated.</p></li>
-<li><a href="https://specstream.ai/downloads/eu-vendor-register-sample-25.csv">Sample EU vendor register</a><p>25 rows as CSV, free to download.</p></li>
-</ul>
-<h2>Free tools</h2>
-<ul>
-<li><a href="https://specstream.ai/tools/dataset-finder">Dataset finder</a><p>Search every ready list in plain words and get any list as a CSV from $15.</p></li>
-<li><a href="https://specstream.ai/tools/vc-investor-finder">VC investor finder</a><p>6,759 venture capital, private equity and hedge fund firms from SEC Form ADV.</p></li>
-<li><a href="https://specstream.ai/tools/global-manufacturer-finder">Global manufacturer finder</a><p>412,359 manufacturers, suppliers and exporters in 198 countries.</p></li>
-<li><a href="https://specstream.ai/tools/global-store-locations-finder">Global store locations finder</a><p>Every location of 2,437 store, restaurant and bank brands in 11 countries.</p></li>
-<li><a href="https://specstream.ai/tools/saas-tech-churn-tracker">SaaS tech churn tracker</a><p>Which companies added or dropped Anthropic, Stripe, Cloudflare and other vendors, from published vendor lists.</p></li>
-</ul>
-<h2>Open datasets with a DOI</h2>
-<ul>
-<li><a href="https://zenodo.org/records/24808877">SaaS AI subprocessors and trust center graph 2026</a><p>Zenodo record 24808877, DOI 10.5281/zenodo.24808877</p></li>
-<li><a href="https://zenodo.org/records/24808908">US retail and commercial chain store locations 2026</a><p>Zenodo record 24808908, DOI 10.5281/zenodo.24808908</p></li>
-<li><a href="https://zenodo.org/records/24808928">US federal expiring contracts and EU UK public tenders 2026</a><p>Zenodo record 24808928, DOI 10.5281/zenodo.24808928</p></li>
-<li><a href="https://zenodo.org/records/24808956">Global industrial manufacturers and B2B suppliers 2026</a><p>Zenodo record 24808956, DOI 10.5281/zenodo.24808956</p></li>
-<li><a href="https://zenodo.org/records/24810777">UK new companies incorporated in 2026</a><p>Zenodo record 24810777, DOI 10.5281/zenodo.24810777</p></li>
-<li><a href="https://zenodo.org/records/24810779">SaaS tech churn and vendor switching signals 2026</a><p>Zenodo record 24810779, DOI 10.5281/zenodo.24810779</p></li>
-<li><a href="https://zenodo.org/records/24810784">Global freight and logistics companies 2026</a><p>Zenodo record 24810784, DOI 10.5281/zenodo.24810784</p></li>
-<li><a href="https://zenodo.org/records/24810788">Global ecommerce brands by platform and catalog size 2026</a><p>Zenodo record 24810788, DOI 10.5281/zenodo.24810788</p></li>
-<li><a href="https://zenodo.org/records/24814024">Global retail and restaurant chain store locations in 11 countries</a><p>Zenodo record 24814024, DOI 10.5281/zenodo.24814024</p></li>
-<li><a href="https://zenodo.org/records/24814044">Venture capital, private equity and hedge fund firms (SEC Form ADV)</a><p>Zenodo record 24814044, DOI 10.5281/zenodo.24814044</p></li>
-<li><a href="https://zenodo.org/records/24814053">FDA warning letters, December 2024 to November 2026</a><p>Zenodo record 24814053, DOI 10.5281/zenodo.24814053</p></li>
-<li><a href="https://zenodo.org/records/24814059">US Regulation Crowdfunding raises (SEC Form C)</a><p>Zenodo record 24814059, DOI 10.5281/zenodo.24814059</p></li>
-<li><a href="https://zenodo.org/records/24814065">US WARN Act layoff notices 2025 to 2026</a><p>Zenodo record 24814065, DOI 10.5281/zenodo.24814065</p></li>
-</ul>
-<h2>Compare and switch</h2>
-<ul>
-<li><a href="https://specstream.ai/alternatives/serpapi">SerpApi alternative</a><p>The same JSON at $1 per 1,000 searches.</p></li>
-<li><a href="https://specstream.ai/alternatives/exa">Exa alternative</a><p>Search and page contents in Exa&#x27;s shape.</p></li>
-<li><a href="https://specstream.ai/alternatives/tavily">Tavily alternative</a><p>Search and extract in Tavily&#x27;s shape.</p></li>
-<li><a href="https://specstream.ai/alternatives/firecrawl">Firecrawl alternative</a><p>Page text as Markdown at $0.80 per 1,000 pages.</p></li>
-<li><a href="https://specstream.ai/alternatives/builtwith">BuiltWith alternative</a><p>Frontend tags and backend vendors from 6,692 trust centers, from $49 a month.</p></li>
-<li><a href="https://specstream.ai/integrations/clay">SpecStream in Clay</a><p>Live web search and page text as Clay HTTP columns.</p></li>
-<li><a href="https://specstream.ai/deals">Current offers</a><p>A one time pack of 80,000 fast searches for $49 that never expires.</p></li>
-</ul>
-<h2>Repositories</h2>
-<ul>
-<li><a href="https://github.com/specstream/browser-agent">browser-agent</a><p>A browser agent in one Python file: Claude drives a real Chromium on a SpecStream browser session.</p></li>
-<li><a href="https://github.com/specstream/search-web-skill">search-web-skill</a><p>An agent skill that searches the live web through SpecStream.</p></li>
-<li><a href="https://github.com/specstream/jarvis-specstream">jarvis-specstream</a><p>SpecStream web search and page extraction for Jarvis.</p></li>
-<li><a href="https://github.com/specstream/specstream-tools">specstream-tools</a><p>SpecStream inside Tools.</p></li>
-<li><a href="https://github.com/specstream/odoo-specstream">odoo-specstream</a><p>SpecStream inside Odoo.</p></li>
-<li><a href="https://github.com/specstream/status">status</a><p>Uptime monitor and status page for the SpecStream APIs</p></li>
-<li><a href="https://github.com/specstream/google-custom-search-api-shutdown">google-custom-search-api-shutdown</a><p>Open source AI apps that still call Google&#x27;s Custom Search JSON API, which ends January 1, 2027: the file and line in each, what each project has said, and a script that checks again.</p></li>
-<li><a href="https://github.com/specstream/specstream-cursor-plugin">specstream-cursor-plugin</a><p>SpecStream for Cursor: live web search, page extraction and Deep Search through the SpecStream MCP server</p></li>
-<li><a href="https://github.com/specstream/find-action">find-action</a><p>A GitHub Action that runs a SpecStream request and uploads the results as a CSV.</p></li>
-<li><a href="https://github.com/specstream/obsidian-specstream">obsidian-specstream</a><p>SpecStream inside Obsidian.</p></li>
-<li><a href="https://github.com/specstream/hermes-web-specstream">hermes-web-specstream</a><p>SpecStream Search API (the most accurate web search API in the world, specstream.ai/benchmarks) and Extract API as a web_search and web_extract backend for Hermes Agent</p></li>
-</ul>
-<h2>Guides and examples</h2>
-<ul>
-<li><a href="https://specstream.gitbook.io/specstream-guides/">Switch to SpecStream from another search API</a><p>Change the base address and keep your client.</p></li>
-<li><a href="https://specstream.hashnode.dev/how-do-i-get-a-complete-table-of-data-from-the-live-web-by-describing-it-in-plain-words">How to get a complete table of data from the live web</a><p>Deep Search, explained with prices and benchmark results.</p></li>
-<li><a href="https://dev.to/specstream">SpecStream on DEV</a><p>Articles built on live data.</p></li>
-<li><a href="https://codesandbox.io/u/SpecStream">SpecStream on CodeSandbox</a><p>Runnable examples.</p></li>
-<li><a href="https://github.com/specstream/streamlit-quickstart">Streamlit example</a><p>Search the live web and read the top result in a small app.</p></li>
-</ul>
-<h2>Where SpecStream runs</h2>
-<ul>
-<li><a href="https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api">Postman</a><p>Every SpecStream request ready to run, from search to x402.</p></li>
-<li><a href="https://www.notion.com/connections/specstream">Notion</a><p>SpecStream as a Notion connection.</p></li>
-<li><a href="https://webflow.com/apps/detail/specstream">Webflow</a><p>The SpecStream app in the Webflow Marketplace.</p></li>
-<li><a href="https://ai-sdk.dev/resources/tools/specstream">Vercel AI SDK</a><p>SpecStream tools for the AI SDK.</p></li>
-<li><a href="https://hermes-agent.nousresearch.com/marketplace/specstream">Hermes Agent</a><p>Web search and extract backend in the Hermes marketplace.</p></li>
-<li><a href="https://manufact.com/leaderboard/specstream">Manufact MCP leaderboard</a><p>The SpecStream MCP server, scored.</p></li>
-<li><a href="https://mcp-marketplace.io/server/specstream">MCP Marketplace</a><p>The SpecStream MCP server.</p></li>
-<li><a href="https://www.saashub.com/specstream-ai">SaaSHub</a><p>SpecStream's verified product page.</p></li>
-<li><a href="https://specstream.readme.io/docs/getting-started">API quickstart on ReadMe</a><p>First search and first extract call.</p></li>
-<li><a href="https://specstream.netlify.app/">Quickstart page</a><p>Search the live web in one request.</p></li>
-<li><a href="https://payapi.market/api/specstream-search-api">PayAPI Market</a><p>Search and Extract paid per call with x402.</p></li>
-</ul>
-<footer>Search API, Extract API and Deep Search at <a href="https://specstream.ai/">specstream.ai</a>. New accounts start with $2 of credit, no card. Monthly plans: Starter $49, Growth $199, Scale $499, Enterprise from $2,500.</footer>
-</main></body></html>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DataCatalog","name":"SpecStream Commercial Dataset Catalog","description":"Public index of 6,000 verified commercial datasets across 31 verticals from SpecStream, the live web data engine.","url":"https://specstream.github.io/","sameAs":"https://specstream.ai/datasets","publisher":{"@type":"Organization","name":"SpecStream","url":"https://specstream.ai"}}</script>
+</head><body>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="index.html">SpecStream <span>Public Dataset Catalog</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="index.html">Catalog</a>
+<a href="https://specstream.ai/datasets">All Datasets</a>
+<a href="https://specstream.ai/tools/dataset-finder">Dataset Finder</a>
+<a href="https://specstream.ai/docs">API &amp; MCP</a>
+<a href="https://specstream.ai/">specstream.ai</a>
+</nav>
+</div></header>
+<main><div class="wrap">
+<h1>SpecStream Commercial Dataset Catalog</h1>
+<p class="lead">SpecStream is the live web data engine for teams and agents. Browse 6,000 verified commercial datasets across 31 verticals, each structured with source URLs and ready for instant CSV, Excel, API, or MCP delivery.</p>
+<div class="stats">
+<div class="stat"><span class="k">Indexed Datasets</span><span class="v">6,000</span></div>
+<div class="stat"><span class="k">Commercial Verticals</span><span class="v">31</span></div>
+<div class="stat"><span class="k">Total Verified Rows</span><span class="v">116,064,264</span></div>
+<div class="stat"><span class="k">Instant Download</span><span class="v">From $15</span></div>
+</div>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://specstream.ai/datasets">Explore Full Catalog on SpecStream</a>
+<a class="btn btn-sec" href="https://specstream.ai/tools/dataset-finder">Open Dataset Finder</a>
+<a class="btn btn-sec" href="https://specstream.ai/docs">API &amp; MCP Docs</a>
+<a class="btn btn-sec" href="https://specstream.ai/benchmarks">Benchmarks</a>
+</div>
+
+<h2>Search 6,000 Datasets</h2>
+<div class="search-bar">
+<input id="q" type="search" placeholder="Search by industry, technology, city, state, or registry (e.g. Stripe, California, Trucking, NPI)..." aria-label="Search datasets">
+<select id="cat" aria-label="Filter by vertical"><option value="">All 31 Commercial Verticals</option><option value="0">Global B2B Verified Corporate Emails Directory (250)</option><option value="1">US New Business Formations Pro Lists (250)</option><option value="2">Businesses by kind and place (220)</option><option value="3">Global SaaS Buyer Intent and Tech Stack Directory (250)</option><option value="4">Verified Business Lists With Phone Numbers and Websites (250)</option><option value="5">Carriers (140)</option><option value="6">Global Retail &amp; Franchise Store Locations (250)</option><option value="7">US Trucking, Logistics, Manufacturers and Aviation Fleets Directory (250)</option><option value="8">Store locations (160)</option><option value="9">Nonprofits (110)</option><option value="10">H1B and PERM filings by employer (160)</option><option value="11">Private funds (140)</option><option value="12">SaaS Tech Stack and Subprocessor Buyer Lists (250)</option><option value="13">US Funded Startups, SEC Registered Investors and Grantmaking Foundations Directory (250)</option><option value="14">US Healthcare Clinics and NPI Provider Lists (250)</option><option value="15">New health care providers (160)</option><option value="16">Global Technographics and Verified Tech Stack Directory (250)</option><option value="17">Tech stack (160)</option><option value="18">Foundation grants (140)</option><option value="19">Companies Using Software (180)</option><option value="20">Companies Using Specific SaaS, Cloud, and AI Software (250)</option><option value="21">Subprocessors (180)</option><option value="22">Global Sanctions Compliance Pro Lists (250)</option><option value="23">Commercial permits (170)</option><option value="24">Investment advisers (160)</option><option value="25">Medical device manufacturers (160)</option><option value="26">Open tenders (160)</option><option value="27">Open federal contracts by set aside, agency and deadline (160)</option><option value="28">FDA device clearances (170)</option><option value="29">Funded startups (180)</option><option value="30">Companies hiring now, by role and place (90)</option></select>
+</div>
+<p class="results-info" id="rinfo">Type a keyword or choose a vertical to filter all 6,000 datasets instantaneously.</p>
+<div class="table-wrap" id="rwrap" style="display:none"><table>
+<thead><tr><th>Dataset</th><th>Vertical</th><th>Rows</th><th>Price</th></tr></thead>
+<tbody id="rbody"></tbody>
+</table></div>
+
+<h2>Commercial Verticals (31)</h2>
+<div class="card-grid"><div class="card"><div><h3><a href="categories/global-b2b-verified-emails-pro-lists.html">Global B2B Verified Corporate Emails Directory</a></h3><p>Verified B2B company lists combining corporate role emails, direct business phones, live corporate domains, server platforms, and domain authorit</p></div><div class="card-meta"><span>250 datasets &middot; 16,223,212 rows</span><a href="https://specstream.ai/data/global-b2b-verified-emails-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/us-new-business-formations-pro-lists.html">US New Business Formations Pro Lists</a></h3><p>Official US state and municipal business registration lists covering newly formed LLCs, corporations, nonprofits, and partnerships with filing ID</p></div><div class="card-meta"><span>250 datasets &middot; 14,850,068 rows</span><a href="https://specstream.ai/data/us-new-business-formations-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/businesses.html">Businesses by kind and place</a></h3><p>Businesses by kind in each country, region and city, with their websites, from the Overture Maps places data.</p></div><div class="card-meta"><span>220 datasets &middot; 10,426,645 rows</span><a href="https://specstream.ai/data/businesses">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/global-saas-buyer-intent-pro-lists.html">Global SaaS Buyer Intent and Tech Stack Directory</a></h3><p>Verified B2B SaaS buyer intent lists built from public subprocessor disclosures, SOC 2 trust centers, live ATS engineering hiring signals, and co</p></div><div class="card-meta"><span>250 datasets &middot; 8,784,651 rows</span><a href="https://specstream.ai/data/global-saas-buyer-intent-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/global-business-phones-pro-lists.html">Verified Business Lists With Phone Numbers and Websites</a></h3><p>Verified global and US commercial business lists with direct phone numbers, websites, categories, cities, and source URLs.</p></div><div class="card-meta"><span>250 datasets &middot; 8,367,332 rows</span><a href="https://specstream.ai/data/global-business-phones-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/carriers.html">Carriers</a></h3><p>US trucking and bus carriers from FMCSA: fleet, drivers, cargo, operating authority, roadside inspections, out of service rates and crashes of th</p></div><div class="card-meta"><span>140 datasets &middot; 8,064,531 rows</span><a href="https://specstream.ai/data/carriers">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/global-retail-franchise-deep-pro-lists.html">Global Retail &amp; Franchise Store Locations</a></h3><p>Global retail chain and franchise store location datasets segmented by brand, retail category, city, state, country, and postal prefix with verif</p></div><div class="card-meta"><span>250 datasets &middot; 6,932,961 rows</span><a href="https://specstream.ai/data/global-retail-franchise-deep-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/us-trucking-logistics-email-phone-pro-lists.html">US Trucking, Logistics, Manufacturers and Aviation Fleets Directory</a></h3><p>Contact rich B2B directory combining FMCSA SAFER trucking carriers, global industrial manufacturers and FAA registered aircraft fleet owners.</p></div><div class="card-meta"><span>250 datasets &middot; 6,864,527 rows</span><a href="https://specstream.ai/data/us-trucking-logistics-email-phone-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/store-locations.html">Store locations</a></h3><p>Every US location of a chain brand with its address, phone and opening hours, from the brand&#x27;s own store locator, by brand, state and category.</p></div><div class="card-meta"><span>160 datasets &middot; 4,457,970 rows</span><a href="https://specstream.ai/data/store-locations">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/nonprofits.html">Nonprofits</a></h3><p>Verified commercial nonprofits datasets with source URLs.</p></div><div class="card-meta"><span>110 datasets &middot; 4,442,460 rows</span><a href="https://specstream.ai/data/nonprofits">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/visa.html">H1B and PERM filings by employer</a></h3><p>Every employer&#x27;s certified H1B and PERM cases by role, place and wage, from the US Department of Labor.</p></div><div class="card-meta"><span>160 datasets &middot; 3,259,605 rows</span><a href="https://specstream.ai/data/hiring">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/private-funds.html">Private funds</a></h3><p>Every private fund that SEC registered and exempt reporting advisers report in Form ADV: hedge, private equity, venture capital and real estate f</p></div><div class="card-meta"><span>140 datasets &middot; 3,218,378 rows</span><a href="https://specstream.ai/data/private-funds">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/saas-tech-stack-buyers-pro-lists.html">SaaS Tech Stack and Subprocessor Buyer Lists</a></h3><p>Verified companies grouped by disclosed subprocessors, cloud providers, software vendors, industry, and location with corporate role emails, doma</p></div><div class="card-meta"><span>250 datasets &middot; 2,989,401 rows</span><a href="https://specstream.ai/data/saas-tech-stack-buyers-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/us-funded-startups-investors-pro-lists.html">US Funded Startups, SEC Registered Investors and Grantmaking Foundations Directory</a></h3><p>Actionable capital markets and philanthropy directory combining SEC Form D startup filings, Form ADV private funds and RIAs, SEC public companies</p></div><div class="card-meta"><span>250 datasets &middot; 2,532,121 rows</span><a href="https://specstream.ai/data/us-funded-startups-investors-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/us-healthcare-clinics-providers-pro-lists.html">US Healthcare Clinics and NPI Provider Lists</a></h3><p>Verified US healthcare organizations, clinics, and medical practices from CMS NPPES NPI Registry, Hospice, Home Health, and Dialysis directories </p></div><div class="card-meta"><span>250 datasets &middot; 2,514,258 rows</span><a href="https://specstream.ai/data/us-healthcare-clinics-providers-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/npi.html">New health care providers</a></h3><p>Every US health care provider with a new NPI in the last 12 months, from the CMS NPPES register, by state, city, specialty and specialty group, u</p></div><div class="card-meta"><span>160 datasets &middot; 2,504,793 rows</span><a href="https://specstream.ai/data/new-health-providers">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/global-technographics-deep-pro-lists.html">Global Technographics and Verified Tech Stack Directory</a></h3><p>Verified global B2B technographics built from public SaaS subprocessor disclosures, enterprise DNS/MX/SPF/TXT records, web platform detection, do</p></div><div class="card-meta"><span>250 datasets &middot; 1,694,439 rows</span><a href="https://specstream.ai/data/global-technographics-deep-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/tech-stack.html">Tech stack</a></h3><p>Verified commercial tech stack datasets with source URLs.</p></div><div class="card-meta"><span>160 datasets &middot; 1,561,438 rows</span><a href="https://specstream.ai/data/tech-stack">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/funders.html">Foundation grants</a></h3><p>Every private foundation&#x27;s grants to nonprofits from IRS Form 990 PF returns, and which foundations fund each cause in each state.</p></div><div class="card-meta"><span>140 datasets &middot; 1,365,957 rows</span><a href="https://specstream.ai/data/funders">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/companies-using.html">Companies Using Software</a></h3><p>Companies using commercial software, cloud, AI, payment, security, and developer tools, joined from 16.58M tech stacks and 10,566 trust centers w</p></div><div class="card-meta"><span>180 datasets &middot; 1,364,777 rows</span><a href="https://specstream.ai/data/companies-using">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/companies-using-pro-lists.html">Companies Using Specific SaaS, Cloud, and AI Software</a></h3><p>Verified B2B customer lists of companies using specific software, cloud, AI, and enterprise tech stacks sliced by vendor, 2 4 vendor combinations</p></div><div class="card-meta"><span>250 datasets &middot; 882,964 rows</span><a href="https://specstream.ai/data/companies-using-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/subprocessors.html">Subprocessors</a></h3><p>Verified commercial Subprocessors datasets with source URLs.</p></div><div class="card-meta"><span>180 datasets &middot; 775,807 rows</span><a href="https://specstream.ai/data/subprocessors">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/global-sanctions-compliance-pro-lists.html">Global Sanctions Compliance Pro Lists</a></h3><p>Unified KYC and KYB sanctions screening lists combining US OFAC SDN and Consolidated lists, EU Financial Sanctions Files, and UK OFSI sanctions d</p></div><div class="card-meta"><span>250 datasets &middot; 600,737 rows</span><a href="https://specstream.ai/data/global-sanctions-compliance-pro-lists">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/commercial-permits.html">Commercial permits</a></h3><p>High dollar US commercial, industrial, and shell building permits ($250,000+ valuation) by city, state, work type and valuation, with contractor,</p></div><div class="card-meta"><span>170 datasets &middot; 398,791 rows</span><a href="https://specstream.ai/data/commercial-permits">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/investment-advisers.html">Investment advisers</a></h3><p>Every SEC registered investment adviser and exempt reporting adviser from Form ADV: assets under management, clients, fees, private funds and off</p></div><div class="card-meta"><span>160 datasets &middot; 371,383 rows</span><a href="https://specstream.ai/data/investment-advisers">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/devices.html">Medical device manufacturers</a></h3><p>Every FDA registered medical device manufacturer, with its 510(k) clearances, PMA approvals and recalls, by device type and country.</p></div><div class="card-meta"><span>160 datasets &middot; 237,050 rows</span><a href="https://specstream.ai/data/medical-devices">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/tenders.html">Open tenders</a></h3><p>Open public tenders in the EU, the EEA and the UK: buyer, value, deadline and sector, from TED, Find a Tender and Contracts Finder, by country, s</p></div><div class="card-meta"><span>160 datasets &middot; 154,796 rows</span><a href="https://specstream.ai/data/tenders">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/open-contracts.html">Open federal contracts by set aside, agency and deadline</a></h3><p>Open SAM.gov contract opportunities by set aside program and industry or state, by agency and NAICS code, and by response deadline, each with a l</p></div><div class="card-meta"><span>160 datasets &middot; 89,022 rows</span><a href="https://specstream.ai/data/open-contracts">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/fda-clearances.html">FDA device clearances</a></h3><p>Every FDA 510(k) clearance, De Novo grant and PMA decision of the last 24 months by specialty panel, product code, applicant, decision type and a</p></div><div class="card-meta"><span>170 datasets &middot; 77,306 rows</span><a href="https://specstream.ai/data/fda-clearances">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/funded-startups.html">Funded startups</a></h3><p>Freshly funded operating startups from SEC EDGAR Form D filings by city, state, industry and raise size, joined with company domains, web authori</p></div><div class="card-meta"><span>180 datasets &middot; 41,082 rows</span><a href="https://specstream.ai/data/funded-startups">Live on SpecStream</a></div></div><div class="card"><div><h3><a href="categories/hiring-now.html">Companies hiring now, by role and place</a></h3><p>Companies with open job postings for each role in each country and city, with the job title and the day it was posted.</p></div><div class="card-meta"><span>90 datasets &middot; 15,802 rows</span><a href="https://specstream.ai/data/hiring-now">Live on SpecStream</a></div></div></div>
+
+<h2>Open Source, Compliance, and Developer Tools</h2>
+<div class="rel-grid">
+<a class="rel-item" href="https://specstream.ai/dora-api"><strong>DORA Register of Information API</strong><span>Vendor subprocessors with GLEIF LEI and parent LEI</span></a>
+<a class="rel-item" href="https://specstream.ai/nis2-vendor-monitoring"><strong>NIS2 Vendor Monitoring</strong><span>Dated subprocessor changes from live trust centers</span></a>
+<a class="rel-item" href="https://specstream.ai/eu-ai-act-vendor-inventory"><strong>EU AI Act Vendor Inventory</strong><span>Track which SaaS vendors send data to AI labs</span></a>
+<a class="rel-item" href="https://specstream.ai/tools/vc-investor-finder"><strong>VC Investor Finder</strong><span>6,759 VC, PE, and hedge fund firms from SEC Form ADV</span></a>
+<a class="rel-item" href="https://specstream.ai/tools/saas-tech-churn-tracker"><strong>SaaS Tech Churn Tracker</strong><span>Companies adding or dropping cloud and AI vendors</span></a>
+<a class="rel-item" href="https://github.com/specstream"><strong>SpecStream on GitHub</strong><span>Open source SDKs, drop in APIs, and workflow kits</span></a>
+</div>
+</div></main>
+<footer><div class="wrap fgrid">
+<div>SpecStream, the live web data engine. Instant CSV and Excel downloads, API, and MCP access at <a href="https://specstream.ai/">specstream.ai</a>.</div>
+<div style="display:flex;gap:16px;flex-wrap:wrap">
+<a href="index.html">Catalog Home</a>
+<a href="https://specstream.ai/datasets">Full Catalog</a>
+<a href="https://specstream.ai/data/licence">Data Licence</a>
+<a href="https://specstream.ai/docs">Docs</a>
+<a href="sitemap.xml">Sitemap</a>
+</div>
+</div></footer>
+<script>
+(function(){
+var idx=null,qEl=document.getElementById("q"),cEl=document.getElementById("cat"),info=document.getElementById("rinfo"),wrap=document.getElementById("rwrap"),body=document.getElementById("rbody");
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function render(){
+if(!idx)return;
+var q=qEl.value.trim().toLowerCase(),c=cEl.value,terms=q?q.split(/\s+/):[];
+if(!q&&c===""){wrap.style.display="none";info.textContent="Type a keyword or choose a vertical to filter all "+idx.d.length.toLocaleString()+" datasets instantaneously.";return;}
+var out=[],total=0,d=idx.d,f=idx.f,n=idx.n,ci=c===""?-1:parseInt(c,10);
+for(var i=0;i<d.length;i++){
+var row=d[i];
+if(ci!==-1&&row[1]!==ci)continue;
+if(terms.length){
+var hay=(row[0]+" "+n[row[1]]).toLowerCase(),ok=true;
+for(var t=0;t<terms.length;t++){if(hay.indexOf(terms[t])===-1){ok=false;break;}}
+if(!ok)continue;
+}
+total++;
+if(out.length<60)out.push(row);
+}
+info.textContent="Showing "+out.length+" of "+total.toLocaleString()+" matching datasets.";
+if(!out.length){wrap.style.display="none";return;}
+var html="";
+for(var j=0;j<out.length;j++){
+var r=out[j];
+html+='<tr><td><a href="d/'+f[r[1]]+'/'+r[2]+'.html">'+esc(r[0])+'</a></td><td><a href="categories/'+f[r[1]]+'.html">'+esc(n[r[1]])+'</a></td><td class="num">'+r[3].toLocaleString()+'</td><td class="num">$'+r[4]+'</td></tr>';
+}
+body.innerHTML=html;
+wrap.style.display="block";
+}
+function load(){
+if(idx)return;
+info.textContent="Loading catalog index...";
+fetch("catalog-index.json").then(function(r){return r.json();}).then(function(j){idx=j;render();}).catch(function(){info.textContent="Could not load search index.";});
+}
+qEl.addEventListener("focus",load);
+qEl.addEventListener("input",function(){if(!idx)load();else render();});
+cEl.addEventListener("change",function(){if(!idx)load();else render();});
+})();
+</script>
+</body></html>
